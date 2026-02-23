@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "argparse": "^2.0.1",
+    "chrome-launcher": "^1.2.1",
+    "chrome-remote-interface": "^0.34.0",
+    "path": "^0.12.7",
+    "shuffle-array": "^1.0.1",
+    "tldjs": "^2.3.2",
+    "url-parse": "^1.5.10",
+    "util": "^0.12.5"
+  }
+}
